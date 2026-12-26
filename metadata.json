@@ -1,0 +1,6 @@
+{
+  "name": "Verba",
+  "description": "An AI English learning studio with a customizable original companion you can replace anytime with your own uploaded character image.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
